@@ -3,136 +3,170 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Learning Hub | Discover and Grow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESX Market Intelligence</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#17243b}
-header{background:#102746;color:white;padding:28px 7%}
-header h1{margin:0;font-size:30px}
-header p{color:#c9d8eb}
-nav{background:#17395f;padding:14px 7%;display:flex;gap:22px;flex-wrap:wrap}
-nav a{color:white;text-decoration:none;font-weight:bold}
-main{max-width:1100px;margin:auto;padding:30px 18px}
-.hero{background:linear-gradient(120deg,#164e78,#167c89);color:white;padding:42px 28px;border-radius:18px}
-.hero h2{font-size:32px;margin-top:0}
-button{background:#087e8b;color:white;border:0;border-radius:8px;padding:12px 18px;font-size:15px;cursor:pointer}
-.search{width:100%;padding:14px;margin:24px 0;border:1px solid #ccd5e0;border-radius:8px;font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:white;padding:22px;border-radius:13px;box-shadow:0 3px 14px #10274612}
-.card h3{color:#146078}
-.progress{height:10px;background:#e1e8ef;border-radius:10px;overflow:hidden}
-.bar{height:100%;width:0;background:#159b83}
-section{margin:35px 0}
-footer{text-align:center;background:#102746;color:white;padding:25px}
-#lesson{display:none;background:white;padding:24px;border-radius:12px;margin-top:20px}
+body{margin:0;background:#0b1422;color:#e8edf5;font-family:Arial,sans-serif}
+header{background:#101f33;padding:24px 6%;border-bottom:1px solid #293c52}
+header h1{color:#54d6a0;margin:0;font-size:27px}
+header p{color:#a9bad0}
+nav{background:#15263b;padding:15px 5%;display:flex;gap:22px;overflow-x:auto}
+nav a{color:#fff;text-decoration:none;white-space:nowrap;font-size:14px}
+main{max-width:1150px;margin:auto;padding:22px 16px}
+.hero{background:linear-gradient(120deg,#153d53,#145c59);padding:30px;border-radius:14px}
+.hero h2{font-size:28px;margin-top:0}
+.tag{color:#63dfaa;font-size:12px;font-weight:bold}
+section{margin:30px 0}
+h2{color:#66d9ad}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#14243a;padding:20px;border:1px solid #263d56;border-radius:12px}
+.card h3{color:#75cbb0}
+.muted{color:#aab9cc;line-height:1.6}
+button{background:#159b79;color:white;border:0;padding:12px 17px;border-radius:7px;cursor:pointer}
+input,textarea{width:100%;padding:13px;background:#0d192a;border:1px solid #34465b;border-radius:7px;color:white;margin:10px 0}
+.report{background:#14243a;padding:22px;border-radius:12px;line-height:1.7}
+details{background:#14243a;padding:16px;margin:10px 0;border-radius:9px}
+summary{cursor:pointer;color:#72d8b1;font-weight:bold}
+footer{text-align:center;padding:30px;background:#101f33;color:#aab9cc;margin-top:40px}
+a{color:#73d8b4}
 </style>
 </head>
 <body>
+
 <header>
-<h1>📚 Learning Hub</h1>
-<p>Discover knowledge. Build skills. Shape your future.</p>
+<div class="tag">ETHIOPIAN SECURITIES EXCHANGE</div>
+<h1>ESX MARKET INTELLIGENCE</h1>
+<p>Market Analysis • Company Insights • Financial Education</p>
 </header>
+
 <nav>
 <a href="#home">Home</a>
-<a href="#courses">Courses</a>
-<a href="#quiz">Quiz</a>
-<a href="#progress">My Progress</a>
+<a href="#daily">Daily Analysis</a>
+<a href="#archive">Report Archive</a>
+<a href="#companies">Companies</a>
+<a href="#learning">Market Learning</a>
 </nav>
+
 <main>
+
 <div class="hero" id="home">
-<h2>Welcome to Your Learning Journey!</h2>
-<p>Explore new subjects, learn at your own pace, and test your knowledge through interactive quizzes.</p>
-<button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">Explore Courses</button>
+<div class="tag">YOUR GATEWAY TO THE ETHIOPIAN CAPITAL MARKET</div>
+<h2>Understand the Market. Discover the Trends.</h2>
+<p>Independent educational coverage of the Ethiopian Securities Exchange through daily market narration, data analysis, company developments and financial education.</p>
+<a href="#daily"><button>Explore Market Analysis</button></a>
 </div>
 
-<section id="courses">
-<h2>Explore Learning Modules</h2>
-<input class="search" id="search" placeholder="Search for a course..." oninput="filterCourses()">
-<div class="grid" id="courseGrid">
-<div class="card course">
-<h3>🌍 Introduction to Science</h3>
-<p>Discover the natural world and scientific thinking.</p>
-<button onclick="openLesson('science')">Start Learning</button>
-</div>
-<div class="card course">
-<h3>💻 Digital Technology</h3>
-<p>Understand computers, the internet, and digital skills.</p>
-<button onclick="openLesson('technology')">Start Learning</button>
-</div>
-<div class="card course">
-<h3>💰 Financial Literacy</h3>
-<p>Learn about saving, budgeting, and money management.</p>
-<button onclick="openLesson('finance')">Start Learning</button>
-</div>
-<div class="card course">
-<h3>📈 Economics</h3>
-<p>Explore markets, trade, supply, and demand.</p>
-<button onclick="openLesson('economics')">Start Learning</button>
-</div>
-</div>
-<div id="lesson">
-<h2 id="lessonTitle"></h2>
-<p id="lessonText"></p>
-<button onclick="closeLesson()">Close Lesson</button>
+<section id="daily">
+<h2>01 / Today's ESX Market Analysis</h2>
+<div class="report">
+<div class="tag">LATEST MARKET REPORT</div>
+<h3>Daily Ethiopian Securities Exchange Review</h3>
+<p class="muted">The latest report will present verified market movements, trading activity, leading gainers and losers, company developments and the forces shaping the market.</p>
+<p><strong>Market date:</strong> December 9, 2026</p>
+<p><strong>Data status:</strong> Awaiting today's verified market data and narration.</p>
+<p class="muted">Market figures will be added only when supported by Aksion.et, Neway Market, official ESX disclosures or supplied market screenshots.</p>
 </div>
 </section>
 
-<section id="quiz">
-<h2>🧠 Quick Knowledge Quiz</h2>
+<section>
+<h2>02 / Market Dashboard</h2>
+<div class="grid">
+<div class="card"><h3>Market Index</h3><p class="muted">Latest verified index value and daily movement.</p></div>
+<div class="card"><h3>Trading Activity</h3><p class="muted">Volume, turnover and number of transactions.</p></div>
+<div class="card"><h3>Top Gainers</h3><p class="muted">Companies recording the strongest gains.</p></div>
+<div class="card"><h3>Top Losers</h3><p class="muted">Companies recording the largest declines.</p></div>
+</div>
+</section>
+
+<section id="archive">
+<h2>03 / Historical Market Reports</h2>
+<p class="muted">Explore previous ESX market analysis and daily narration.</p>
+<input id="search" placeholder="Search reports by date or topic..." oninput="filterReports()">
+<div id="reports">
+<div class="card reportItem">
+<h3>December 8, 2026</h3>
+<p class="muted">Daily market report — awaiting verified narration and data entry.</p>
+</div>
+<div class="card reportItem">
+<h3>December 7, 2026</h3>
+<p class="muted">Daily market report — awaiting verified narration and data entry.</p>
+</div>
+</div>
+</section>
+
+<section id="companies">
+<h2>04 / Company Analysis</h2>
+<div class="grid">
+<div class="card"><h3>Banking Sector</h3><p class="muted">Bank listings, share performance, capital developments and disclosures.</p></div>
+<div class="card"><h3>Ethio Telecom</h3><p class="muted">Trading activity, company announcements and market developments.</p></div>
+<div class="card"><h3>Other Listed Companies</h3><p class="muted">Company profiles, performance and corporate updates.</p></div>
+</div>
+</section>
+
+<section>
+<h2>05 / Market Education</h2>
+<details>
+<summary>What is a stock exchange?</summary>
+<p class="muted">A stock exchange is an organized marketplace where investors buy and sell securities under established rules.</p>
+</details>
+<details>
+<summary>What are market gainers and losers?</summary>
+<p class="muted">Gainers are shares whose prices have increased during a selected period. Losers are shares whose prices have decreased.</p>
+</details>
+<details>
+<summary>What is trading volume?</summary>
+<p class="muted">Trading volume measures the number of shares exchanged during a given period.</p>
+</details>
+<details>
+<summary>What is market liquidity?</summary>
+<p class="muted">Liquidity describes how easily a security can be bought or sold without significantly affecting its price.</p>
+</details>
+</section>
+
+<section id="learning">
+<h2>06 / Test Your Market Knowledge</h2>
 <div class="card">
-<p id="question">What does HTML stand for?</p>
-<div id="answers">
-<button onclick="answer(0)">Hyper Text Markup Language</button>
-<button onclick="answer(1)">High Technology Machine Language</button>
-<button onclick="answer(2)">Home Tool Management Language</button>
-</div>
-<p id="feedback"></p>
+<p><strong>What does trading volume measure?</strong></p>
+<button onclick="check(1)">Number of shares traded</button>
+<button onclick="check(2)">Company profit</button>
+<button onclick="check(2)">Share price only</button>
+<p id="answer"></p>
 </div>
 </section>
 
-<section id="progress">
-<h2>📊 Your Learning Progress</h2>
+<section>
+<h2>07 / Information Sources</h2>
 <div class="card">
-<p>Lessons opened: <strong id="count">0</strong></p>
-<div class="progress"><div class="bar" id="bar"></div></div>
-<p id="progressText">Start a lesson to begin your progress.</p>
+<p><a href="https://www.aksion.et/" target="_blank">Aksion.et</a></p>
+<p><a href="https://esx.et/" target="_blank">Ethiopian Securities Exchange</a></p>
+<p><a href="https://www.cma.gov.et/" target="_blank">Capital Market Authority</a></p>
+<p class="muted">Neway Market data and user-provided screenshots will also be incorporated when available. All data will be identified by source and date.</p>
 </div>
 </section>
+
 </main>
+
 <footer>
-<p>Learning Hub © 2026 | Knowledge for Everyone</p>
+<h3>ESX MARKET INTELLIGENCE</h3>
+<p>Independent Market Analysis and Financial Education</p>
+<p>Data-driven. Transparent. Educational.</p>
+<p>© 2026 ESX Market Intelligence</p>
+<p class="muted">This website is an independent educational project and is not an official ESX website.</p>
 </footer>
+
 <script>
-let lessons=0;
-const content={
-science:["Introduction to Science","Science is the systematic study of the natural world through observation, experiments, and evidence. It helps us understand nature and solve problems."],
-technology:["Digital Technology","Digital technology uses computers and electronic systems to create, store, process, and share information. The internet connects people around the world."],
-finance:["Financial Literacy","Financial literacy means understanding how to manage money. Important skills include budgeting, saving, spending wisely, and planning for the future."],
-economics:["Introduction to Economics","Economics studies how people and societies use limited resources. Supply and demand help explain how markets determine prices."]
-};
-function openLesson(type){
-document.getElementById('lessonTitle').textContent=content[type][0];
-document.getElementById('lessonText').textContent=content[type][1];
-document.getElementById('lesson').style.display='block';
-lessons++;
-document.getElementById('count').textContent=lessons;
-document.getElementById('bar').style.width=Math.min(lessons*25,100)+'%';
-document.getElementById('progressText').textContent='You have opened '+lessons+' lesson(s).';
-document.getElementById('lesson').scrollIntoView({behavior:'smooth'});
-}
-function closeLesson(){document.getElementById('lesson').style.display='none'}
-function filterCourses(){
-let value=document.getElementById('search').value.toLowerCase();
-document.querySelectorAll('.course').forEach(c=>{
-c.style.display=c.textContent.toLowerCase().includes(value)?'block':'none';
+function filterReports(){
+let q=document.getElementById('search').value.toLowerCase();
+document.querySelectorAll('.reportItem').forEach(item=>{
+item.style.display=item.textContent.toLowerCase().includes(q)?'block':'none';
 });
 }
-function answer(choice){
-let feedback=document.getElementById('feedback');
-if(choice===0){feedback.textContent='✅ Correct! HTML means Hyper Text Markup Language.';}
-else{feedback.textContent='❌ Not quite. Try again!';}
+function check(n){
+document.getElementById('answer').textContent=
+n===1?'Correct! Trading volume measures the number of shares traded.':'Not quite. Try again!';
 }
 </script>
+
 </body>
 </html>
